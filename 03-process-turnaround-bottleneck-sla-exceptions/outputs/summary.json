@@ -1,0 +1,23 @@
+{
+  "data_label": "SIMULATED fixed-seed synthetic data; no TwinLine data used",
+  "seed": 99,
+  "cases": 5000,
+  "median_tat_hours": 46.25,
+  "p90_tat_hours": 89.18,
+  "sla_breach_pct": 19.8,
+  "cases_with_any_exception_pct": 43.32,
+  "breach_pct_no_exceptions": 11.33,
+  "breach_pct_with_exceptions": 30.89,
+  "bottleneck_stage": "Approval",
+  "bottleneck_mean_share_of_tat_pct": 37.495,
+  "bottleneck_median_wait_hours": 12.398,
+  "bottleneck_median_process_hours": 1.104,
+  "bottleneck_p90_total_hours": 42.351,
+  "top_exception": "Approver unavailable",
+  "top_exception_case_share_pct": 14.48,
+  "top_exception_breach_lift_pp": 29.82,
+  "counterfactual_cut_bottleneck_wait_25pct_breach_pct": 15.16,
+  "counterfactual_cut_bottleneck_wait_25pct_median_tat_hours": 42.85,
+  "counterfactual_halve_top_exception_delay_breach_pct": 17.72,
+  "counterfactual_halve_top_exception_delay_median_tat_hours": 45.31
+}

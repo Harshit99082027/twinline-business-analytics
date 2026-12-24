@@ -1,0 +1,5 @@
+channel,customers,churned_within_window_pct,observed_revenue_lakh,revenue_share_pct,retention_age6_cohorts1_6_pct
+Organic,1926,27.52,1789.37,31.42,74.39
+Paid,2402,39.26,1804.18,31.68,56.89
+Partner,1262,32.96,1126.04,19.77,66.03
+Referral,1102,28.22,975.45,17.13,74.87

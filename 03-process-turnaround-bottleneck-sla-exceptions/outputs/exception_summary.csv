@@ -1,0 +1,5 @@
+exception,stage_hit,cases,case_share_pct,breach_pct_with,breach_pct_without,breach_lift_pp,median_tat_with_hours,median_tat_without_hours,total_exception_delay_hours
+Approver unavailable,Approval,724,14.48,45.3,15.48,29.82,65.63,44.1,17792.22
+Rework loop,Review,577,11.54,40.73,17.07,23.66,59.93,45.06,9023.17
+Missing documents,Validation,835,16.7,28.14,18.13,10.02,52.89,45.25,5923.08
+System queue,Intake,519,10.38,20.42,19.73,0.7,47.62,46.22,972.86

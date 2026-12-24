@@ -1,0 +1,6 @@
+stage,median_wait_hours,median_process_hours,median_total_hours,p90_total_hours,mean_share_of_tat_pct,median_hours_breached_cases,median_hours_within_sla_cases
+Intake,1.362,0.749,2.352,5.049,5.97,2.108,2.414
+Validation,4.524,1.504,6.922,16.792,17.668,7.15,6.876
+Review,8.172,2.974,12.58,28.745,30.516,15.291,12.064
+Approval,12.398,1.104,15.42,42.351,37.495,26.796,13.729
+Closure,2.258,0.916,3.349,7.095,8.351,3.076,3.411

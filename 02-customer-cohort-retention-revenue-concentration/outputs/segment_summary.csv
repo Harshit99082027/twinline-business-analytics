@@ -1,0 +1,4 @@
+segment,customers,churned_within_window_pct,observed_revenue_lakh,median_monthly_revenue_inr,customer_share_pct,revenue_share_pct
+Enterprise,554,11.01,2964.5,78939.0,8.28,52.05
+Mid-market,1584,22.73,1707.32,16494.0,23.67,29.98
+SMB,4554,39.06,1023.22,3884.0,68.05,17.97
